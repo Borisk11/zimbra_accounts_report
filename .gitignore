@@ -1,0 +1,6 @@
+# Generated reports / Сгенерированные отчёты
+zimbra_accounts_by_size.tsv
+zimbra_accounts_by_alpha.tsv
+zimbra_accounts.csv
+*.tsv
+*.csv
